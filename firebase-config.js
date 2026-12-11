@@ -1,10 +1,10 @@
 // Konfigurasi Firebase Realtime Database - SUMATIF ONLINE SD NEGERI 003 BATAM KOTA
 const FIREBASE_CONFIG = {
-  apiKey: "ISI_API_KEY_FIREBASE",
-  authDomain: "ISI_PROJECT_ID.firebaseapp.com",
-  databaseURL: "https://ISI_PROJECT_ID-default-rtdb.asia-southeast1.firebasedatabase.app",
-  projectId: "ISI_PROJECT_ID",
-  storageBucket: "ISI_PROJECT_ID.appspot.com",
-  messagingSenderId: "ISI_SENDER_ID",
-  appId: "ISI_APP_ID"
+  apiKey: "AIzaSyAs4D5_1Mtu6pjhlNgK_pg_XME2dS3-uIk",
+  authDomain: "sumatif-batamkota-sdnegeri003.firebaseapp.com",
+  databaseURL: "https://sumatif-batamkota-sdnegeri003-default-rtdb.asia-southeast1.firebasedatabase.app",
+  projectId: "sumatif-batamkota-sdnegeri003",
+  storageBucket: "sumatif-batamkota-sdnegeri003.firebasestorage.app",
+  messagingSenderId: "111049663620",
+  appId: "1:111049663620:web:a843426056203a2eb10ed1"
 };
