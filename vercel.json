@@ -1,0 +1,7 @@
+{
+  "rewrites": [
+    { "source": "/peserta", "destination": "/index.html" },
+    { "source": "/pengawas", "destination": "/index.html" },
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}
